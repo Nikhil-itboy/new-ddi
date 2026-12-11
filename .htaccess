@@ -1,0 +1,6 @@
+# DDI - legacy .html URLs redirect to the new .php pages
+# (pages were converted to PHP so header.php / footer.php can be included)
+RewriteEngine On
+RewriteBase /DDI/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.+)\.html$ $1.php [R=301,L]
